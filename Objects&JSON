@@ -1,0 +1,48 @@
+challenge1:
+
+let car = {
+    brand: "Toyota",
+    model: "Etios",
+    year: 2019
+};
+
+console.log(`Mi auto es un ${car.brand} ${car.model} del ${car.year}`);
+
+let carJSON = JSON.stringify(car);
+console.log(carJSON);
+
+challenge2: 
+
+let person = {
+    age: 18
+};
+
+function getolder(person) {
+    person.age = person.age + 1;
+    console.log("updated person.age:", person.age);
+    return person;
+}
+
+getolder(person);
+
+challenge3: 
+
+function cloneObject(obj) {
+  // Creamos un nuevo objeto copiando todo lo que tiene obj
+  const copia = { ...obj };
+  return copia; // devolvemos la nueva caja
+}
+
+// Probamos
+const original = { name: "Eze", age: 25 };
+const copia = cloneObject(original);
+
+console.log("Original:", original); // { name: 'Eze', age: 25 }
+console.log("Copia:", copia);       // { name: 'Eze', age: 25 }
+
+// Cambiamos la copia
+copia.age = 30;
+
+console.log("Después de cambiar la copia:");
+console.log("Original:", original); // sigue { name: 'Eze', age: 25 }
+console.log("Copia:", copia);       // { name: 'Eze', age: 30 }
